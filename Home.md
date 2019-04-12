@@ -94,6 +94,57 @@ specificity = TN/N，表示的是所有负例中被分对的比例，衡量了�
 
 <details>
 
+  <summary>代价函数</summary>
+
+  
+**常见的代价函数**> 
+
+**二次代价函数**
+
+$$J=\frac{1}{2n}\sum_x\Vert y(x)-a^L(x)\Vert^2$$
+
+
+**交叉熵代价函数(cross-entropy)**
+
+$$J = \frac{1}{n}\sum_x[y\ln a + (1-y)\ln{(1-a)}]$$
+
+**在神经网络中为什么用交叉熵代价函数优于二次代价函数？**
+
+在神经网络中的激活函数一般是sigmoid函数，用二次代价函数时由于sigmoid函数的偏导数影响，在输出接近0和1时（sigmoid函数的梯度很小），使用梯度下降算法在最开始训练起来速度就很慢。而交叉熵的权重学习速度不受激活函数的梯度影响，因此训练速度比较快。
+
+
+
+
+</details>
+
+</details>
+
+<details>
+
+  <summary>这里是下拉</summary>
+
+  
+
+  这里是下拉内显示的内容，记得先空一行
+
+</details>
+
+</details>
+
+<details>
+
+  <summary>这里是下拉</summary>
+
+  
+
+  这里是下拉内显示的内容，记得先空一行
+
+</details>
+
+</details>
+
+<details>
+
   <summary>这里是下拉</summary>
 
   
